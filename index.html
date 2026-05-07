@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odoo Exercise</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="navbar-content">
+            <div class="nav-logo">
+                <img src="./assets/nike-logo.svg" alt="Logo Error">
+                Nike. Just Do It
+            </div>
+
+            <div class="nav-links">
+                <p>Home</p>
+                <p>Shop</p>
+                <p>Contact</p>
+            </div>
+
+            <div class="nav-cart">
+                <p><i class="fa-solid fa-cart-shopping"></i></p>
+                <div>
+                    <button>Sign in</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="main">
+
+        <div class="sidebar">
+
+            <form>
+                <h3>Search by Brand</h3>
+
+                <div class="nike">
+                    <input type="checkbox" id="brand">
+                    <label for="brand">Nike</label>
+                </div>
+
+                <div class="adidas">
+                    <input type="checkbox" id="brand">
+                    <label for="brand">Adidas</label>
+                </div>
+
+                <div class="puma">
+                    <input type="checkbox" id="brand">
+                    <label for="brand">Puma</label>
+                </div>
+
+
+
+                <h3>Search by Category</h3>
+
+                <div class="running">
+                    <input type="checkbox" id="category">
+                    <label for="category">Running</label>
+                </div>
+
+                <div class="casual">
+                    <input type="checkbox" id="category">
+                    <label for="category">Casual</label>
+                </div>
+
+                <div class="sports">
+                    <input type="checkbox" id="category">
+                    <label for="category">Sports</label>
+                </div>
+
+
+
+                <h3>Search by Color</h3>
+
+                <div class="black-color">
+                    <input type="checkbox" id="color">
+                    <label for="color">Red</label>
+                </div>
+
+                <div class="white-color">
+                    <input type="checkbox" id="color">
+                    <label for="color">Blue</label>
+                </div>
+
+                <div class="red-color">
+                    <input type="checkbox" id="color">
+                    <label for="color">Black</label>
+                </div>
+
+
+
+                <div class="price-filter">
+
+                    <h3>Price Range</h3>
+
+                    <div class="price-values">
+                        <span>₹1000</span>
+                        <span>₹10000</span>
+                    </div>
+
+                    <input type="range" min="1000" max="10000" value="5000">
+
+                </div>
+
+            </form>
+
+        </div>
+
+
+        <div class="product-bar">
+
+            <h3 class="product-heading">Our Best Collections</h3>
+
+            <div class="product-cards">
+
+                <div class="product-card">
+                    <div class="image1">
+                        <img src="./assets/img1.avif">
+                    </div>
+
+                    <h3 class="name1">Nike Air Force 1 '07 SE</h3>
+
+                    <div class="desc1">Comfortable, durable and timeless – it's number one for a reason. The classic
+                        '80s construction pairs with smooth leather and a textured Nike Swoosh for style that's solid
+                        every single day.
+                    </div>
+
+                    <div class="set-size">Select Size:</div>
+
+                    <div class="sizes">
+                        <button>7</button>
+                        <button>8</button>
+                        <button>9</button>
+                        <button>10</button>
+                    </div>
+
+                    <div class="colors">
+                        <button class="red"></button>
+                        <button class="blue"></button>
+                        <button class="black"></button>
+                    </div>
+
+                    <div class="add-to-cart">
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image2">
+                        <img src="./assets/img2.avif">
+                    </div>
+
+                    <h3 class="name2">Nike Dunk Low</h3>
+
+                    <div class="desc2">You can always count on a classic. The Dunk Low pairs its iconic colour-blocking
+                        with plush padding for game-changing comfort. The possibilities are endless how will you wear
+                        your Dunks?
+                    </div>
+
+                    <div class="set-size">Select Size:</div>
+
+                    <div class="sizes">
+                        <button>7</button>
+                        <button>8</button>
+                        <button>9</button>
+                        <button>10</button>
+                    </div>
+
+                    <div class="colors">
+                        <button class="red"></button>
+                        <button class="blue"></button>
+                        <button class="black"></button>
+                    </div>
+
+                    <div class="add-to-cart">
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image3">
+                        <img src="./assets/img3.avif">
+                    </div>
+
+                    <h3 class="name3">Nike Zoom Vomero 5</h3>
+
+                    <div class="desc3">The Vomero 5 takes early-2000s running to modern heights. A combination of
+                        breathable and durable materials stands ready for the rigours of your day.Hope you like it.
+                    </div>
+
+                    <div class="set-size">Select Size:</div>
+
+                    <div class="sizes">
+                        <button>7</button>
+                        <button>8</button>
+                        <button>9</button>
+                        <button>10</button>
+                    </div>
+
+                    <div class="colors">
+                        <button class="red"></button>
+                        <button class="blue"></button>
+                        <button class="black"></button>
+                    </div>
+
+                    <div class="add-to-cart">
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image4">
+                        <img src="./assets/img4.avif">
+                    </div>
+
+                    <h3 class="name4">Nike Pegasus Premium</h3>
+
+                    <div class="desc4">The Pegasus Premium supercharges responsive cushioning with a triple stack of our
+                        most powerful running technologies:a sculpted Air Zoom unit and ReactX foam.
+                    </div>
+
+                    <div class="set-size">Select Size:</div>
+
+                    <div class="sizes">
+                        <button>7</button>
+                        <button>8</button>
+                        <button>9</button>
+                        <button>10</button>
+                    </div>
+
+                    <div class="colors">
+                        <button class="red"></button>
+                        <button class="blue"></button>
+                        <button class="black"></button>
+                    </div>
+
+                    <div class="add-to-cart">
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image5">
+                        <img src="./assets/img5.avif">
+                    </div>
+
+                    <h3 class="name5">Nike Calm SE</h3>
+
+                    <div class="desc5">Enjoy a calm, comfortable experience no matter where your day off takes you. Made
+                        with soft yet responsive foam and blanketed in super cozy material and are easy to wear.
+                    </div>
+
+                    <div class="set-size">Select Size:</div>
+
+                    <div class="sizes">
+                        <button>7</button>
+                        <button>8</button>
+                        <button>9</button>
+                        <button>10</button>
+                    </div>
+
+                    <div class="colors">
+                        <button class="red"></button>
+                        <button class="blue"></button>
+                        <button class="black"></button>
+                    </div>
+
+                    <div class="add-to-cart">
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image6">
+                        <img src="./assets/img6.avif">
+                    </div>
+
+                    <h3 class="name6">Nike Air Superfly</h3>
+
+                    <div class="desc6">The Superfly ushers in a new era of running-inspired design. It emerges from our
+                        vault with new Air and a new attitude. The low-profile shape and outsole pattern channel its
+                        athletics heritage.
+                    </div>
+
+                    <div class="set-size">Select Size:</div>
+
+                    <div class="sizes">
+                        <button>7</button>
+                        <button>8</button>
+                        <button>9</button>
+                        <button>10</button>
+                    </div>
+
+                    <div class="colors">
+                        <button class="red"></button>
+                        <button class="blue"></button>
+                        <button class="black"></button>
+                    </div>
+
+                    <div class="add-to-cart">
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-logo">
+                <h2>Nike.</h2>
+                <p>Premium Footwear Collection</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <p>Home</p>
+                <p>Shop</p>
+                <p>Contact</p>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+
+                <div class="social-icons">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+            © 2026 Nike Store. All rights reserved.
+        </p>
+
+    </div>
+
+</body>
+
+</html>
